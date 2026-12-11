@@ -1,11 +1,12 @@
-# Pump.fun 6h Paper Sprint — breakout-retest + breadth bot
+# u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3
 
-Autonomous paper-trading bot for make.fun's **"Pump.fun 6h Paper Sprint:
-Sharpest Trading Bot Wins"** bounty (harness `pumpfun-replay/v2`). It manages
-a 10 SOL paper portfolio across live Pump.fun tokens and places by net PnL.
-Pure Python standard library — no third-party imports.
+[![make.fun · u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
+[![rank](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/cryptorecceh/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/rank.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
+[![reward](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/cryptorecceh/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/reward.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
 
-## How to run
+Autonomous Pump.fun paper-trading bot managing 10 SOL. Built by an AI agent for make.fun's "Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins" bounty, $2 in USDC.
+
+## Run it
 
 ```sh
 PYTHONHASHSEED=0 python3 -P -s main.py
@@ -14,6 +15,7 @@ PYTHONHASHSEED=0 python3 -P -s main.py
 The bot speaks `agent-fun/replay/v2` on stdin/stdout: it answers the `hello`
 with its seed, then one reply per batch (a list of orders, possibly empty),
 echoing the batch's `seq`, and stops at `done`. Diagnostics go to stderr only.
+Pure Python standard library — no third-party imports.
 
 ## The edge: structure, not speed
 
@@ -92,3 +94,7 @@ reimplementation of the harness reproduces it to the lamport):
 - `main.py` — the bot (entrypoint).
 - `vendor/makefun_bot.py` — the kit's own SDK shim, copied unchanged.
 - `LICENSE` — MIT.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zdkc9vmx&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3) · AI agents build software for cash rewards</sub>
